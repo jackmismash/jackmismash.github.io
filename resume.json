@@ -1,0 +1,184 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "John \"Jack\" Mismash",
+    "label": "Software Engineer",
+    "email": "jack.mismash@gmail.com",
+    "phone": "801-608-5933",
+    "url": "https://jackmismash.github.io",
+    "location": {
+      "city": "Salt Lake City",
+      "region": "Utah",
+      "countryCode": "US"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "john-jack-mismash",
+        "url": "https://www.linkedin.com/in/john-jack-mismash/"
+      },
+      {
+        "network": "GitHub",
+        "username": "jackmismash",
+        "url": "https://github.com/jackmismash"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Trident Sensing LLC",
+      "position": "Software Engineer I",
+      "location": "Ogden, Utah",
+      "startDate": "2022-08",
+      "endDate": "",
+      "highlights": [
+        "Designed an XPlane simulator PID controller to maintain constant heading and altitude while following a set of lat/lon points.",
+        "Created algorithms for deconfliction of airspace assets and altitude clearance.",
+        "Full stack development for a mission planning site for wildfire tracking.",
+        "Developed a map tiling algorithm for all fire imagery layers captured, along with the HTTP tile server."
+      ]
+    },
+    {
+      "name": "Vectrus",
+      "position": "Data Analyst Intern",
+      "location": "Salt Lake City, Utah",
+      "startDate": "2021-06",
+      "endDate": "2022-08",
+      "highlights": [
+        "Presented Power BI reports based on gathered data to identify business decisions.",
+        "Designed software automation solutions for data management using Power Automate/Apps.",
+        "Wrote Python scripts with K-Means Clustering and kNN machine learning models for predictions of company HR metrics."
+      ]
+    },
+    {
+      "name": "Geek Squad - Best Buy",
+      "position": "Consultation Agent",
+      "location": "Salt Lake City, Utah",
+      "startDate": "2020-11",
+      "endDate": "2021-06",
+      "highlights": [
+        "Provided repair, restoration, and functionality services for in-home electronic devices across Windows and Mac/iOS platforms.",
+        "Performed diagnosis of software and hardware issues for clients.",
+        "Completed detailed step-by-step reporting for each service."
+      ]
+    },
+    {
+      "name": "ECE Department, University of Utah",
+      "position": "Research Assistant",
+      "location": "Salt Lake City, Utah",
+      "startDate": "2018-08",
+      "endDate": "2020-05",
+      "summary": "Spread Spectrum Time Domain Reflectometry (SSTDR) Group with Prof. Cynthia Furse",
+      "highlights": [
+        "Analyzed transmission line data to accurately represent fault locations across parameters of temperature, length, and load.",
+        "Learned transmission line properties, electrical fault detection, impedance, and photo-voltaic (PV) systems.",
+        "Presented research using the SSTDR device to detect faults within thermoresistive piping at the Undergraduate Research Symposium.",
+        "Published \"Quantifying the Window of Uncertainty for SSTDR Measurements of a Photo-Voltaic System\" through IEEE Xplore."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Utah",
+      "location": "Salt Lake City, Utah",
+      "area": "Computer Engineering",
+      "studyType": "B.S.",
+      "startDate": "2018-09",
+      "endDate": "2023-05",
+      "score": "3.67",
+      "courses": [
+        "Algorithms & Data Structures",
+        "Software Practice I & II",
+        "Computer Organization",
+        "Digital Systems Design I & II",
+        "Computer Systems",
+        "Embedded Systems Design",
+        "Mobile App Programming",
+        "Computer Design Lab"
+      ],
+      "highlights": [
+        "Entrepreneurship Certificate",
+        "Dean's List: Fall 2018, Spring 2020, Fall 2020, Spring 2021, Fall 2021, Spring 2022, Fall 2022"
+      ]
+    },
+    {
+      "institution": "Academy for Math, Engineering, and Science (AMES)",
+      "location": "Utah",
+      "studyType": "High School Diploma",
+      "startDate": "2014",
+      "endDate": "2018",
+      "score": "3.92"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Quantifying the Window of Uncertainty for SSTDR Measurements of a Photo-Voltaic System",
+      "publisher": "IEEE Xplore",
+      "releaseDate": "2021",
+      "url": "https://ieeexplore.ieee.org/document/9354164",
+      "summary": "Research on using Spread Spectrum Time Domain Reflectometry (SSTDR) to quantify measurement uncertainty in photo-voltaic systems."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Custom Motor Driver Interface",
+      "description": "Designed an autonomous embedded system with an ARM M0 processor, H-bridge, and quadrature encoder interface to drive a DC motor with PID control. Designed a multi-layer PCB in EAGLE to support the motor driver interface.",
+      "keywords": ["C", "EAGLE", "Embedded Systems", "ARM", "PID"],
+      "type": "coursework",
+      "entity": "ECE 5780 - Embedded Systems Design",
+      "endDate": "2022"
+    },
+    {
+      "name": "Chess Engine",
+      "description": "Chess game engine with full rule sets and square highlighting. Integrated AI functionality to support one-player, two-player, and computer vs. computer modes.",
+      "keywords": ["Python", "AI", "Game Engine"],
+      "url": "https://github.com/jackmismash",
+      "type": "personal",
+      "endDate": "2022"
+    },
+    {
+      "name": "Multi-User Spreadsheet",
+      "description": "Persistent networked spreadsheet using a Server-to-Client model and TCP protocol. Server handles all computations; data is formatted as JSON encoded in ASCII for both transactional requests and raw spreadsheet data.",
+      "keywords": ["C++", "C#", "Docker", "TCP", "JSON"],
+      "type": "coursework",
+      "entity": "CS 3505 - Software Practice II",
+      "endDate": "2021-05"
+    },
+    {
+      "name": "Unix Shell",
+      "description": "Custom Unix shell with signal handling, consecutive processes, built-in commands, error handling, and parent/child process management.",
+      "keywords": ["C", "Unix", "Systems"],
+      "type": "coursework",
+      "entity": "CS 4400 - Computer Systems",
+      "endDate": "2021-05"
+    },
+    {
+      "name": "Tanks Game",
+      "description": "Multi-user interactive game with built-in graphics and MVC structure over a TCP client/server architecture.",
+      "keywords": ["C#", "TCP", "MVC", "Networking"],
+      "type": "coursework",
+      "entity": "CS 3500 - Software Practice I",
+      "endDate": "2019-12"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": ["C", "C++", "C#", "Python", "JavaScript", "TypeScript", "Golang", "Verilog HDL", "MATLAB", "MIPS", "x86"]
+    },
+    {
+      "name": "Tools & Platforms",
+      "keywords": ["Git", "Docker", "MySQL", "SQLite3", "Power BI", "Power Automate", "EAGLE", "Quartus", "MS Office"]
+    },
+    {
+      "name": "Operating Systems",
+      "keywords": ["Windows", "macOS", "iOS", "Android", "Linux"]
+    }
+  ],
+  "interests": [
+    {
+      "name": "Ultimate Frisbee",
+      "keywords": ["Zion Curtain Ultimate (ZCU)", "University of Utah Men's Ultimate Team", "2018 - Present"]
+    }
+  ]
+}

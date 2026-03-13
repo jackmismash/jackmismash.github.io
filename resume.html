@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Jack Mismash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: #2a2a2a;
+      --text: #e0e0e0;
+      --muted: #777;
+      --accent: #7ee8a2;
+      --font: 'JetBrains Mono', monospace;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 18px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 5rem 3rem;
+    }
+
+    main {
+      width: 100%;
+      max-width: 960px;
+    }
+
+    /* Top nav */
+    .back {
+      display: inline-block;
+      margin-bottom: 2rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.8rem;
+      transition: color 0.15s;
+    }
+    .back:hover { color: var(--accent); }
+
+    /* Header */
+    .r-header {
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .r-name {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    .r-name span { color: var(--accent); }
+
+    .r-label {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-top: 0.25rem;
+    }
+
+    .r-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .r-contact a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.78rem;
+      transition: color 0.15s;
+    }
+
+    .r-contact a:hover { color: var(--accent); }
+
+    /* Sections */
+    .r-section {
+      margin-bottom: 2.25rem;
+    }
+
+    .r-section-title {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Work / Education entries */
+    .entry {
+      margin-bottom: 1.5rem;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .entry-dates {
+      font-size: 0.75rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-top: 0.15rem;
+    }
+
+    .entry-location {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .entry-summary {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      font-style: italic;
+    }
+
+    .entry-bullets {
+      list-style: none;
+      margin-top: 0.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .entry-bullets li {
+      font-size: 0.95rem;
+      color: var(--text);
+      padding-left: 1rem;
+      position: relative;
+      line-height: 1.5;
+    }
+
+    .entry-bullets li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .skill-row {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      align-items: baseline;
+    }
+
+    .skill-name {
+      font-size: 0.75rem;
+      color: var(--muted);
+      min-width: 100px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 1px 6px;
+      color: var(--text);
+    }
+
+    /* Projects */
+    .project-entry {
+      margin-bottom: 1.25rem;
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+
+    .project-name {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--accent);
+    }
+
+    .project-year {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .project-entity {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 0.1rem;
+    }
+
+    .project-desc {
+      font-size: 0.95rem;
+      margin-top: 0.35rem;
+      line-height: 1.5;
+      color: var(--text);
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.4rem;
+    }
+
+    /* Publication */
+    .pub-entry {
+      margin-bottom: 1rem;
+    }
+
+    .pub-name {
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .pub-meta {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    .pub-meta a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Print button */
+    .print-btn {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 0.75rem;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .print-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* ── Print styles ───────────────────────────── */
+    @media print {
+      @page { margin: 0.75in; }
+
+      body {
+        background: #fff;
+        color: #111;
+        padding: 0;
+        font-size: 11px;
+      }
+
+      main { max-width: 100%; }
+
+      :root {
+        --bg: #fff;
+        --text: #111;
+        --muted: #555;
+        --accent: #1a7a42;
+        --border: #ccc;
+        --surface: #fff;
+      }
+
+      .back, .print-btn { display: none; }
+
+      .r-name span { color: #1a7a42; }
+      .r-section-title { color: #1a7a42; border-color: #ccc; }
+      .project-name { color: #1a7a42; }
+      .entry-bullets li::before { color: #1a7a42; }
+
+      .entry { margin-bottom: 0.75rem; }
+      .r-section { margin-bottom: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">← jackmismash.github.io</a>
+    <div id="resume">Loading...</div>
+  </main>
+  <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+
+  <script>
+    function fmt(dateStr) {
+      if (!dateStr) return 'Present';
+      const [year, month] = dateStr.split('-');
+      if (!month) return year;
+      const d = new Date(parseInt(year), parseInt(month) - 1);
+      return d.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+    }
+
+    function tag(text) {
+      return `<span class="tag">${text}</span>`;
+    }
+
+    function renderWork(jobs) {
+      return jobs.map(j => `
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">${j.position}</span>
+            <span class="entry-dates">${fmt(j.startDate)} – ${fmt(j.endDate)}</span>
+          </div>
+          <div class="entry-sub">${j.name}${j.location ? ` · <span class="entry-location">${j.location}</span>` : ''}</div>
+          ${j.summary ? `<div class="entry-summary">${j.summary}</div>` : ''}
+          ${j.highlights?.length ? `<ul class="entry-bullets">${j.highlights.map(h => `<li>${h}</li>`).join('')}</ul>` : ''}
+        </div>
+      `).join('');
+    }
+
+    function renderEducation(edu) {
+      return edu.map(e => `
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">${e.institution}</span>
+            <span class="entry-dates">${fmt(e.startDate)} – ${fmt(e.endDate)}</span>
+          </div>
+          <div class="entry-sub">${e.studyType} in ${e.area}${e.score ? ` · GPA ${e.score}` : ''}</div>
+          ${e.highlights?.length ? `<ul class="entry-bullets">${e.highlights.map(h => `<li>${h}</li>`).join('')}</ul>` : ''}
+        </div>
+      `).join('');
+    }
+
+    function renderSkills(skills) {
+      return `<div class="skills-grid">${skills.map(s => `
+        <div class="skill-row">
+          <span class="skill-name">${s.name}</span>
+          <div class="skill-tags">${s.keywords.map(tag).join('')}</div>
+        </div>
+      `).join('')}</div>`;
+    }
+
+    function renderProjects(projects) {
+      return projects.map(p => `
+        <div class="project-entry">
+          <div class="project-header">
+            <span class="project-name">${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${p.name}</a>` : p.name}</span>
+            <span class="project-year">${p.endDate || ''}</span>
+          </div>
+          ${p.entity ? `<div class="project-entity">${p.entity}</div>` : ''}
+          <p class="project-desc">${p.description}</p>
+          ${p.keywords?.length ? `<div class="project-tags">${p.keywords.map(tag).join('')}</div>` : ''}
+        </div>
+      `).join('');
+    }
+
+    function renderPublications(pubs) {
+      return pubs.map(p => `
+        <div class="pub-entry">
+          <div class="pub-name">${p.name}</div>
+          <div class="pub-meta">${p.publisher} · ${p.releaseDate} · <a href="${p.url}" target="_blank" rel="noopener">View on IEEE Xplore</a></div>
+        </div>
+      `).join('');
+    }
+
+    fetch('resume.json')
+      .then(r => r.json())
+      .then(data => {
+        const { basics, work, education, skills, projects, publications } = data;
+        const contactLinks = [
+          basics.email ? `<a href="mailto:${basics.email}">${basics.email}</a>` : '',
+          basics.phone ? `<a href="tel:${basics.phone}">${basics.phone}</a>` : '',
+          ...( basics.profiles?.map(p => `<a href="${p.url}" target="_blank" rel="noopener">${p.network}</a>`) || [])
+        ].filter(Boolean);
+
+        document.getElementById('resume').innerHTML = `
+          <header class="r-header">
+            <div class="r-name">John <span>(Jack)</span> Mismash</div>
+            <div class="r-label">${basics.label} · ${basics.location.city}, ${basics.location.region}</div>
+            <div class="r-contact">${contactLinks.join('')}</div>
+          </header>
+
+          <section class="r-section">
+            <div class="r-section-title">Experience</div>
+            ${renderWork(work)}
+          </section>
+
+          <section class="r-section">
+            <div class="r-section-title">Education</div>
+            ${renderEducation(education)}
+          </section>
+
+          <section class="r-section">
+            <div class="r-section-title">Skills</div>
+            ${renderSkills(skills)}
+          </section>
+
+          <section class="r-section">
+            <div class="r-section-title">Projects</div>
+            ${renderProjects(projects)}
+          </section>
+
+          <section class="r-section">
+            <div class="r-section-title">Publications</div>
+            ${renderPublications(publications)}
+          </section>
+        `;
+      })
+      .catch(() => {
+        document.getElementById('resume').textContent = 'Failed to load resume.json';
+      });
+  </script>
+</body>
+</html>

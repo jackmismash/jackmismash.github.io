@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack Mismash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: #2a2a2a;
+      --text: #e0e0e0;
+      --muted: #777;
+      --accent: #7ee8a2;
+      --font: 'JetBrains Mono', monospace;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 18px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 5rem 3rem;
+    }
+
+    main {
+      width: 100%;
+      max-width: 960px;
+    }
+
+    /* Header */
+    .header {
+      margin-bottom: 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--border);
+      margin-bottom: 1.25rem;
+    }
+
+    .name {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .name span {
+      color: var(--accent);
+    }
+
+    .tagline {
+      margin-top: 0.5rem;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    /* Nav links */
+    nav {
+      display: flex;
+      gap: 1.5rem;
+      margin-top: 1.25rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 1rem;
+      font-family: var(--font);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Section */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-label {
+      font-family: var(--font);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    /* Project list */
+    .project-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .project-list li {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      transition: border-color 0.15s;
+    }
+
+    .project-list li:hover {
+      border-color: var(--accent);
+    }
+
+    .project-list li a {
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .project-name {
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .lang {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .fork {
+      font-size: 0.68rem;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 1px 5px;
+    }
+
+    .project-desc {
+      margin-top: 0.4rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: auto;
+      padding-top: 3rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-family: var(--font);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="header">
+      <img class="avatar" src="photo.png" alt="Jack Mismash" />
+      <h1 class="name">John <span>(Jack)</span> Mismash</h1>
+      <p class="tagline">Software Engineer</p>
+      <nav>
+        <a href="/resume.html">Resume</a>
+        <a href="https://github.com/jackmismash" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/john-jack-mismash/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:jack.mismash@gmail.com">jack.mismash@gmail.com</a>
+      </nav>
+    </header>
+
+    <section>
+      <p class="section-label">Projects</p>
+      <ul class="project-list">
+        <li>
+          <a href="https://github.com/jackmismash/qmk_firmware" target="_blank" rel="noopener">
+            <span class="project-name">qmk_firmware</span>
+            <span class="project-meta"><span class="lang">C</span><span class="fork">fork</span></span>
+          </a>
+          <p class="project-desc">Open-source keyboard firmware for Atmel AVR and Arm USB families</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>jackmismash.github.io</footer>
+</body>
+</html>
