@@ -123,23 +123,40 @@
     {
       "name": "Custom Motor Driver Interface",
       "description": "Designed an autonomous embedded system with an ARM M0 processor, H-bridge, and quadrature encoder interface to drive a DC motor with PID control. Designed a multi-layer PCB in EAGLE to support the motor driver interface.",
-      "keywords": ["C", "EAGLE", "Embedded Systems", "ARM", "PID"],
+      "keywords": [
+        "C",
+        "EAGLE",
+        "Embedded Systems",
+        "ARM",
+        "PID"
+      ],
       "type": "coursework",
       "entity": "ECE 5780 - Embedded Systems Design",
       "endDate": "2022"
     },
     {
       "name": "Chess Engine",
-      "description": "Chess game engine with full rule sets and square highlighting. Integrated AI functionality to support one-player, two-player, and computer vs. computer modes.",
-      "keywords": ["Python", "AI", "Game Engine"],
-      "url": "https://github.com/jackmismash",
+      "description": "Python chess engine with full FIDE rules and a pygame client featuring move highlighting and AI (greedy/minimax). Extended with a separate frontend/backend web app for human and AI play modes.",
+      "keywords": [
+        "Python",
+        "pygame",
+        "AI",
+        "Full Stack"
+      ],
+      "url": "https://github.com/jackmismash/ChessGame",
       "type": "personal",
-      "endDate": "2022"
+      "endDate": "2023"
     },
     {
       "name": "Multi-User Spreadsheet",
       "description": "Persistent networked spreadsheet using a Server-to-Client model and TCP protocol. Server handles all computations; data is formatted as JSON encoded in ASCII for both transactional requests and raw spreadsheet data.",
-      "keywords": ["C++", "C#", "Docker", "TCP", "JSON"],
+      "keywords": [
+        "C++",
+        "C#",
+        "Docker",
+        "TCP",
+        "JSON"
+      ],
       "type": "coursework",
       "entity": "CS 3505 - Software Practice II",
       "endDate": "2021-05"
@@ -147,7 +164,11 @@
     {
       "name": "Unix Shell",
       "description": "Custom Unix shell with signal handling, consecutive processes, built-in commands, error handling, and parent/child process management.",
-      "keywords": ["C", "Unix", "Systems"],
+      "keywords": [
+        "C",
+        "Unix",
+        "Systems"
+      ],
       "type": "coursework",
       "entity": "CS 4400 - Computer Systems",
       "endDate": "2021-05"
@@ -155,7 +176,12 @@
     {
       "name": "Tanks Game",
       "description": "Multi-user interactive game with built-in graphics and MVC structure over a TCP client/server architecture.",
-      "keywords": ["C#", "TCP", "MVC", "Networking"],
+      "keywords": [
+        "C#",
+        "TCP",
+        "MVC",
+        "Networking"
+      ],
       "type": "coursework",
       "entity": "CS 3500 - Software Practice I",
       "endDate": "2019-12"
@@ -164,21 +190,53 @@
   "skills": [
     {
       "name": "Languages",
-      "keywords": ["C", "C++", "C#", "Python", "JavaScript", "TypeScript", "Golang", "Verilog HDL", "MATLAB", "MIPS", "x86"]
+      "keywords": [
+        "C",
+        "C++",
+        "C#",
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Golang",
+        "Verilog HDL",
+        "MATLAB",
+        "MIPS",
+        "x86"
+      ]
     },
     {
       "name": "Tools & Platforms",
-      "keywords": ["Git", "Docker", "MySQL", "SQLite3", "Power BI", "Power Automate", "EAGLE", "Quartus", "MS Office"]
+      "keywords": [
+        "Git",
+        "Docker",
+        "MySQL",
+        "SQLite3",
+        "Power BI",
+        "Power Automate",
+        "EAGLE",
+        "Quartus",
+        "MS Office"
+      ]
     },
     {
       "name": "Operating Systems",
-      "keywords": ["Windows", "macOS", "iOS", "Android", "Linux"]
+      "keywords": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android",
+        "Linux"
+      ]
     }
   ],
   "interests": [
     {
       "name": "Ultimate Frisbee",
-      "keywords": ["Zion Curtain Ultimate (ZCU)", "University of Utah Men's Ultimate Team", "2018 - Present"]
+      "keywords": [
+        "Zion Curtain Ultimate (ZCU)",
+        "University of Utah Men's Ultimate Team",
+        "2018 - Present"
+      ]
     }
   ]
 }

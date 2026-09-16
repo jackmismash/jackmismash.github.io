@@ -52,12 +52,12 @@
 %	Comment any of the lines below if they are not required
 %-------------------------------------------------------------------------------
 % Available options: circle|rectangle,edge/noedge,left/right
-\photo[circle,noedge,left]{profile}
+% \photo[circle,noedge,left]{profile}
 \name{Claud D.}{Park}
 \position{Software Engineer{\enskip\cdotp\enskip}Security Expert}
-\address{246-1002, Gwangmyeongmayrouge Apt. 86, Cheongna lime-ro, Seo-gu, Incheon-si, 404-180, Rep. of KOREA}
+\address{246{-}1002, Gwangmyeongmayrouge Apt. 86, Cheongna lime-ro, Seo-gu, Incheon-si, 404{-}180, Rep.\ of KOREA}
 
-\mobile{(+82) 10-9030-1843}
+\mobile{(+82) 10{-}9030{-}1843}
 \email{posquit0.bj@gmail.com}
 \homepage{www.posquit0.com}
 \github{posquit0}
@@ -69,7 +69,7 @@
 % \reddit{reddit-id}
 % \extrainfo{extra informations}
 
-\quote{``Be the change that you want to see in the world. Now!"}
+\quote{``Be the change that you want to see in the world. Now''!}
 
 
 %-------------------------------------------------------------------------------
@@ -77,15 +77,14 @@
 %	All of the below lines must be filled out
 %-------------------------------------------------------------------------------
 % The company being applied to
-\recipient
-  {Company Recruitment Team}
+\recipient{Company Recruitment Team}
   {Google Inc.\\1600 Amphitheatre Parkway\\Mountain View, CA 94043}
 % The date on the letter, default is the date of compilation
 \letterdate{\today}
 % The title of the letter
 \lettertitle{Job Application for Software Engineer}
 % How the letter is opened
-\letteropening{Dear Mr./Ms./Dr. LastName,}
+\letteropening{Dear Mr./Ms./Dr.\ LastName,}
 % How the letter is closed
 \letterclosing{Sincerely,}
 % Any enclosures with the letter
@@ -96,18 +95,17 @@
 \begin{document}
 
 % Print the header with above personal informations
-% Give optional argument to change alignment(C: center, L: left, R: right)
+% Give optional argument to change alignment (C: center, L: left, R: right)
 \makecvheader[R]
 
-% Print the footer with 3 arguments(<left>, <center>, <right>)
+% Print the footer with 3 arguments (<left>, <center>, <right>)
 % Leave any of these blank if they are not needed
-\makecvfooter
-  {\today}
+\makecvfooter{\today}
   {Claud D. Park~~~·~~~Cover Letter}
   {}
 
 % Print the title with above letter informations
-\makelettertitle
+\makelettertitle{}
 
 %-------------------------------------------------------------------------------
 %	LETTER CONTENT
@@ -128,6 +126,6 @@ Duis sit amet magna ante, at sodales diam. Aenean consectetur porta risus et sag
 
 %-------------------------------------------------------------------------------
 % Print the signature and enclosures with above letter informations
-\makeletterclosing
+\makeletterclosing{}
 
 \end{document}

@@ -1,72 +1,41 @@
-%	SECTION TITLE
 \cvsection{Professional Experience}
 
-% CONTENT
 \begin{cventries}
-  \cventry
-    {\color{BrickRed}{\textbf{Software Engineer I}}} % Job Title
-    {Trident Sensing LLC}         % Organization
-    {Ogden, Utah}                 % Location
-    {August 2022 - September 2026}{      % Date(s)
-      \begin{cvitems} % Description(s) of Tasks/Responsibilities
-        \item {Designed an XPlane simulator PID controller to maintain constant heading and altitude while following a set of lat/lon points.}
-        \item {Created algorithms for deconfliction of airspace assets and altitude clearance.}
-        \item {Full stack development for a mission planning site of wildfire tracking.}
-        \item {Developed a map tiling algorithm for all fire imagery layers captured, along with the HTTP tile server.}
-      \end{cvitems}
-    }
+  \cventry{Software Engineer I}                % Role
+      {Trident Sensing Inc.}                   % Organization
+      {SLC / Ogden, UT}                        % Location
+      {August 2022--September 2026}            % Date
+      {
+        \begin{cvitems}
+          \item{Owned the full-stack wildfire mission-planning app (Go, TypeScript) and closed 200+ tickets across product and infra.}
+          \item{Built airspace deconfliction and altitude-clearance algorithms for manned and unmanned firefighting corridors.}
+          \item{Built map tiling and an HTTP tile server for multi-layer fire imagery, including NASA FIRMS satellite data.}
+          \item{Set up Raspberry Pi units to receive ADS-B and served live aircraft tracks to an ADS-B hub alongside mission assets.}
+          \item{Built CI/CD and Kubernetes (Garden) deployments for Go and C++ services, including golangci-lint quality gates.}
+          \item{Designed an X-Plane PID controller to hold heading and altitude along lat/lon routes for mission simulation.}
+        \end{cvitems}
+      }
 
-  \cventry
-    {\color{BrickRed}{\textbf{{Data Analyst Intern}}}}           % Job title
-    {Vectrus}                         % Organization
-    {SLC, Utah}                       % Location
-    {June 2021 - August 2022}{        % Date(s)
-      \begin{cvitems} % Description(s) of Tasks/Responsibilities
-        \item {Presented Power BI reports based on gathered data to identify business decisions.}
-        \item {Designed software automation solutions for data management using Power Automate/Apps.}
-        \item {Wrote Python scripts with K-Means Clustering and kNN machine learning models to use for predictions of company HR metrics.}
-      \end{cvitems}
-    }
+  \cventry{Data Analyst Intern}                % Role
+      {Vectrus}                                % Organization
+      {Salt Lake City, UT}                     % Location
+      {June 2021--August 2022}                 % Date
+      {
+        \begin{cvitems}
+          \item{Presented Power BI reports from gathered data to inform business decisions.}
+          \item{Designed data-management automation with Power Automate and Power Apps.}
+          \item{Wrote Python K-Means and kNN models to predict company HR metrics.}
+        \end{cvitems}
+      }
 
-  \cventry
-    {\color{BrickRed}{\textbf{{Research Assistant}}}}     % Job Title
-    {ECE Department (University of Utah)} % Organization
-    {SLC, Utah}                           % Location
-    {August 2018 - May 2020}{               % Date(s)
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Analyzed transmission line data to accurately represent fault locations with parameters of temperature, length, or load.}
-        \item {Learned about transmission line properties, electrical fault detection, impedance, and photo-voltaic (PV) systems.}
-        \item {Presented research using the SSTDR device to detect faults within thermoresistive piping at the
-        \newline
-        \textbf{\color{BrickRed}{Undergraduate Research Symposium}}.}
-        \item {Published \textbf{\textit{\color{BrickRed}{Quantifying the Window of Uncertainty for SSTDR Measurements of a Photo-Voltaic System}}} through IEEE Xplore. 
-        \newline Link: \textit{\textbf{https://ieeexplore.ieee.org/document/9354164}}}
-      \end{cvitems}
-    }
-    
-        \cventry
-    {ECE 5780 - \textit{Embedded Sys Design}}
-    {Custom Motor Driver Interface} % Event
-    {} % Location
-    {2022} % Date(s)
-    {
-     \begin{cvitems} % Description(s)
-        \item {Designed an autonomous embedded system with an ARM M0 processor, H-bridge, and a quad. encoder interface to drive a DC motor with PID control.}
-        \item {Designed a multi-layer PCB in EAGLE to support the motor driver interface.}
-    \end{cvitems}
-    }
-    
-    \cventry
-    {Personal Project} % Role
-    {Chess Engine} % Event
-    {} % Location
-    {2022} % Date(s)
-    {
-      \begin{cvitems} % Description(s)
-        \item{Chess game engine with all necessary functionality of rule sets and square highlighting.}
-        \item{Integrated AI functionality to allow for one, two, or computer vs. computer modes.}
-        \item{Link:
-        \href{https://github.com/jackmismash/ChessGame}{\textit{\textbf{Github}}}}
-      \end{cvitems}}
-
+  \cventry{Research Assistant}                 % Role
+      {ECE Department, University of Utah}     % Organization
+      {Salt Lake City, UT}                     % Location
+      {August 2018--May 2020}                  % Date
+      {
+        \begin{cvitems}
+          \item{Analyzed transmission-line data to locate electrical faults across temperature, length, and load.}
+          \item{Presented SSTDR fault-detection research at the Undergraduate Research Symposium.}
+        \end{cvitems}
+      }
 \end{cventries}
